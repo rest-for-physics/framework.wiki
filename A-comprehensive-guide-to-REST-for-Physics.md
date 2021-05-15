@@ -2,4 +2,5 @@ REST is developed based on ROOT. It provides additional classes for the data ana
 
 REST is organized with several libraries. The center of them is libRestCore. Inside this library we have several base classes which builds up the whole framework of REST. libRestCore relies on the library libRestTools, which provide some basic tools(string tools, output tools, units tools) and some external codes. Up on libRestCore, other REST libraries such as libRestProcesses, libRestMetadata, libRestEvents and libRestTasks are built.
 
-[[TRestMetadata : Initializing REST classes through XML format configuration files]]
+1. [[TRestMetadata : Initializing REST classes through XML format configuration files]]
+2. [[TRestManager : managing REST core classes]]
