@@ -1,1 +1,1 @@
-[[A comprehensive guide to the REST for Physics]]
+[[A comprehensive guide to REST for Physics]]
