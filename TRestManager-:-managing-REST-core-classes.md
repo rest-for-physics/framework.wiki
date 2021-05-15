@@ -4,18 +4,22 @@ TRestManager performs initialization for its managed core classes by a strategy 
 
 ```
 <TRestManager ... >
- <TRestRun ... >
-  <TRestDetectorReadout ... >
-   ...
-  </TRestDetectorReadout>
- </TRestRun>
- <TRestProcessRunner ...>
-  ...
- </TRestProcessRunner>
- <addTask .../>
- <globals>
-  ...
- </globals>
+  <globals>
+    ...
+  </globals>
+  
+  <TRestRun ... >
+    <TRestDetectorReadout ... >
+      ...
+    </TRestDetectorReadout>
+  </TRestRun>
+  
+  <TRestProcessRunner ...>
+    ...
+  </TRestProcessRunner>
+  
+  <addTask .../>
+  
 </TRestManager>
 ```
 
